@@ -1,0 +1,62 @@
+window.background, dialog.background {background:#121419;color:#f3f4f7;font-size:14px;}
+button, dropdown>button {background:#24272f;box-shadow:none;text-shadow:none;color:#e7e9ef;border:1px solid #363a44;border-radius:8px;padding:7px 13px;font-weight:600;min-height:22px;}
+button:hover, dropdown>button:hover {background:#333843;border-color:#535966;}
+button:disabled {opacity:.52;}
+button:focus-visible, entry:focus-within {outline:2px solid #ffab63;outline-offset:1px;}
+.sidebar {background:#191c22;border-right:1px solid #2c3038;padding:27px 16px 21px;}
+.brand {padding:0 6px 23px;}
+.wordmark {font-size:20px;font-weight:900;letter-spacing:1px;}
+.micro {font-size:10px;letter-spacing:1.6px;color:#969dac;font-weight:700;}
+.section {margin:20px 12px 7px;}
+button.nav,button.utility {background:transparent;border:1px solid transparent;padding:10px 12px;color:#b7bdca;font-size:14px;}
+button.nav:hover,button.utility:hover {background:#242830;color:#ffffff;}
+button.nav:checked {background:#392b23;color:#ffac68;border-color:#59402e;}
+.badge {color:#d5d9e1;font-size:12px;background:#30343d;border-radius:6px;padding:2px 7px;}
+button.nav:checked .badge {background:#61402b;color:#ffbc82;}
+button.utility box {margin:0;}
+.sidebar separator {background:#30343c;margin:12px 5px;}
+button.play {background:#ff9a4d;color:#1b1613;border-color:#ff9a4d;padding:12px 10px;font-weight:800;font-size:15px;}
+button.play:hover {background:#ffb16d;}
+.content {padding:24px 26px 15px;}
+.page-title {font-size:28px;font-weight:800;letter-spacing:-.6px;}
+entry, searchentry {background:#1d2027;color:#f2f4f8;border:1px solid #353945;border-radius:8px;padding:7px 12px;min-height:24px;box-shadow:none;}
+entry image, searchentry image {color:#a8afc0;}
+entry placeholder {color:#9098a8;}
+popover contents, popover listview, popover list {background:#22262d;color:#f3f5fa;}
+popover row:hover,popover row:selected {background:#414652;}
+.card {background:#1c1f26;border:1px solid #2b2f38;border-radius:12px;padding:14px;}
+.card:hover {background:#20242c;border-color:#414651;}
+.thumb {background:#30343c;color:#949cac;border-radius:9px;}
+.heading {font-size:16px;font-weight:750;color:#fafafa;}
+.byline {font-size:13px;color:#9ea7b8;}
+.description {color:#c1c7d2;font-size:13px;}
+.meta {color:#949eb0;font-size:12px;}
+button.link,button.icon {padding:6px;background:transparent;border:1px solid transparent;color:#acb5c5;}
+button.link:hover,button.icon:hover {background:#353942;color:#fff;}
+button.install {background:#392c24;color:#ffaf70;border-color:#684831;min-width:74px;}
+button.install:hover {background:#573b29;}
+button.done:disabled {background:#1d322d;color:#82d9b0;opacity:1;border-color:transparent;min-width:74px;}
+button.delete:hover {background:#4e282e;color:#ff898c;}
+.warning {color:#ffc26c;}
+.bar {margin:7px 0 3px;}
+.footer {border-top:1px solid #30343c;padding-top:12px;}
+button.footer-health {background:transparent;color:#8fdcb8;font-size:12px;border:none;padding:2px 0;}
+button.footer-health.warning {color:#ffbd72;}
+.status {font-size:12px;color:#aab2c2;}
+scrollbar slider {min-width:9px;min-height:9px;background:#474d58;}
+scrollbar {background:transparent;}
+button.suggested-action {background:#ff9a4d;color:#1c1511;}
+button.nav label.nav-title, button.utility label,button.install label,button.play label,button.footer-health label,button.done:disabled label,button.play image {color:inherit;opacity:1;}
+button:disabled label {color:#b6bdcc;}
+button.install,button.done:disabled {min-width:87px;}
+button.nav:checked image {color:#ffac68;}
+button.done:disabled label {color:#85e1b6;}
+button.install label {color:#ffb67b;}
+button.play label {color:#21160f;}
+button.footer-health label {color:#8fdcb8;}
+button.footer-health.warning label {color:#ffc26c;}
+button.nav:checked label.nav-title {color:#ffac68;}
+button.utility label {color:#b7bdca;}
+dropdown arrow {margin-left:9px;}
+searchentry image {margin-right:8px;}
+label.warning {background:transparent;}

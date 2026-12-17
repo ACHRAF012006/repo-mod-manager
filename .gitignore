@@ -1,0 +1,9 @@
+target/
+*.log
+*.tar.gz
+my-mod-code.txt
+backups/
+repaired-mod-code.txt
+
+/repo-manager
+*.sha256
